@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "577919185425",
+    "project_id": "gtechprojects",
+    "storage_bucket": "gtechprojects.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:577919185425:android:7f5b698019b205612ff7b0",
+        "android_client_info": {
+          "package_name": "com.app.curvify"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTZNDDHZFSKFbQAYNWuXeLKiI-LfdT9oU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:577919185425:android:5fd0c7d7bd8324252ff7b0",
+        "android_client_info": {
+          "package_name": "com.docora.document"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTZNDDHZFSKFbQAYNWuXeLKiI-LfdT9oU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:577919185425:android:83e13b347191a9df2ff7b0",
+        "android_client_info": {
+          "package_name": "com.radharani.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTZNDDHZFSKFbQAYNWuXeLKiI-LfdT9oU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
