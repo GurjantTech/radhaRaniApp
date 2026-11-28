@@ -39,6 +39,7 @@ fun BannerAd(placement: String, modifier: Modifier = Modifier) {
         AdView(context).apply {
             setAdSize(adSize)
             adUnitId = BuildConfig.ADMOB_BANNER_ID
+            setOnPaidEventListener { AdRevenue.report("banner", placement, it, responseInfo) }
             adListener = object : AdListener() {
                 override fun onAdLoaded() { loaded = true }
                 override fun onAdFailedToLoad(error: LoadAdError) {

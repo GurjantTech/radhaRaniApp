@@ -69,6 +69,7 @@ object InterstitialAdManager {
         if (now - lastShownAt < MIN_INTERVAL_MILLIS) return
         if (now - AdsManager.lastFullScreenAdAt < GAP_AFTER_OTHER_FULLSCREEN_MILLIS) return
 
+        current.setOnPaidEventListener { AdRevenue.report("interstitial", "mantra_info_exit", it, current.responseInfo) }
         current.fullScreenContentCallback = object : FullScreenContentCallback() {
             override fun onAdShowedFullScreenContent() {
                 lastShownAt = System.currentTimeMillis()

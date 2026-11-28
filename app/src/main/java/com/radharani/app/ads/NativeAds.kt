@@ -60,6 +60,7 @@ object NativeAds {
         loading += key
         AdLoader.Builder(context.applicationContext, BuildConfig.ADMOB_NATIVE_ID)
             .forNativeAd { ad ->
+                ad.setOnPaidEventListener { AdRevenue.report("native", key, it, ad.responseInfo) }
                 loading -= key
                 failedAt.remove(key)
                 ads.remove(key)?.destroy()

@@ -60,6 +60,7 @@ object RewardedAdManager {
     /** Shows the rewarded ad; the reward (ad-free session) is granted only if the user earns it. */
     fun show(activity: Activity) {
         val current = ad ?: return load(activity)
+        current.setOnPaidEventListener { AdRevenue.report("rewarded", "ad_free_session", it, current.responseInfo) }
         current.fullScreenContentCallback = object : FullScreenContentCallback() {
             override fun onAdShowedFullScreenContent() {
                 AdsManager.lastFullScreenAdAt = System.currentTimeMillis()

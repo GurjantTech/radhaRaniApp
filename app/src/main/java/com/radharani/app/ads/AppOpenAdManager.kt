@@ -84,6 +84,7 @@ object AppOpenAdManager : Application.ActivityLifecycleCallbacks, DefaultLifecyc
         if (now - lastShownAt < MIN_INTERVAL_MILLIS || !shouldShow()) return
         if (now - AdsManager.lastFullScreenAdAt < TimeUnit.MINUTES.toMillis(1)) return
 
+        ad.setOnPaidEventListener { AdRevenue.report("app_open", null, it, ad.responseInfo) }
         ad.fullScreenContentCallback = object : FullScreenContentCallback() {
             override fun onAdShowedFullScreenContent() {
                 lastShownAt = System.currentTimeMillis()

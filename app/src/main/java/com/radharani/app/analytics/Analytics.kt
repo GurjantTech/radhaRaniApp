@@ -84,5 +84,7 @@ object Analytics {
         const val APP_EXIT = "app_exit"
         const val APP_EXIT_CANCEL = "app_exit_cancel"
         const val AD_LOAD_FAILED = "ad_load_failed"
+        /** One per paid ad impression, with its revenue (see ads/AdRevenue). */
+        const val AD_REVENUE = "ad_revenue"
     }
 }
