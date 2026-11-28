@@ -19,12 +19,13 @@ val admobTestRewardedId = "ca-app-pub-3940256099942544/5224354917"
 val admobTestBannerId = "ca-app-pub-3940256099942544/9214589741"
 
 // LIVE ids. Used only by release builds.
-val admobLiveAppId = "ca-app-pub-2294761279203706~9271291216"
-val admobLiveAppOpenId = "ca-app-pub-2294761279203706/8847145570"
-val admobLiveBannerId = "ca-app-pub-2294761279203706/2473308914"
-val admobLiveInterstitialId = "ca-app-pub-2294761279203706/8064933988"
-val admobLiveNativeId = "ca-app-pub-2294761279203706/8332848095"
-val admobLiveRewardedId = "ca-app-pub-2294761279203706/3555290449"
+val admobLiveAppId = "ca-app-pub-2294761279203706~2453730255"
+
+val admobLiveBannerId = "ca-app-pub-2294761279203706/2706981315"
+val admobLiveInterstitialId = "ca-app-pub-2294761279203706/1567345376"
+val admobLiveNativeId = "ca-app-pub-2294761279203706/7576164617"
+val admobLiveAppOpenId = "ca-app-pub-2294761279203706/2515409629"
+val admobLiveRewardedId = "ca-app-pub-2294761279203706/6263082941"
 
 android {
     namespace = "com.radharani.app"
@@ -34,8 +35,8 @@ android {
         applicationId = "com.radharani.app"
         minSdk = 24
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 3
+        versionName = "1.0.3"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
